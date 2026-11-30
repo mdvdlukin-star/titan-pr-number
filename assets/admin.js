@@ -208,7 +208,7 @@ function renderBars(responses) {
       el.innerHTML = `<p class="bars-empty">Пока нет данных</p>`;
       return;
     }
-    const top = Math.max(1, max || entries[0][1]);
+    const top = Math.max(1, max || Math.max(...entries.map(([, count]) => count)));
     el.innerHTML = entries
       .map(([label, count]) => `
         <div class="bar-row">
@@ -241,6 +241,7 @@ const LABELS = {
   risk: "Уровень безумия",
   idea: "Идея",
   prMemes: "Мемы PR",
+  ownMeme: "Свой мем",
   mustHave: "Обязательно",
   taboo: "Не шутить про",
   finalPhrase: "Финальная фраза",
@@ -373,6 +374,7 @@ const DEMO_RESPONSES = [
     risk: "74",
     idea: "Начинаем как серьёзная пресс-конференция, где каждая говорит умные слова, а к третьей минуте все уже танцуют. Никто не помнит, как мы к этому пришли.",
     prMemes: "Бесконечные согласования; «Мы всё согласовали»; Правки от всех",
+    ownMeme: "«Согласовано, но не с первого раза»",
     mustHave: "Руководство; Бренд «Титан»",
     taboo: "Политика; Личные темы",
     finalPhrase: "Вопросы? Вопросов нет. Выходим.",

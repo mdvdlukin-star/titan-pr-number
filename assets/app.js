@@ -510,6 +510,8 @@ function init() {
   initSliders();
 
   $("#saveState").textContent = restored ? "Черновик восстановлен" : "Черновик сохраняется";
+  const demoBar = $("#demoBar");
+  if (demoBar) demoBar.hidden = !!CONFIG.apiUrl;
   goToStep(state.step || 0, { scroll: false, persist: false });
 
   $$("[data-next]", form).forEach((btn) => {

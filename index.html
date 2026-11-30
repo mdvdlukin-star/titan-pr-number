@@ -10,7 +10,7 @@
 <meta property="og:title" content="Новый год. Сцена. Мы.">
 <meta property="og:description" content="Анкета для девушек PR-отдела: соберём номер, который не стыдно показать коллегам.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2305060a'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23dfe9ff' stroke-opacity='.35'/%3E%3Cpath d='M20 24h24M32 24v20' stroke='%23eef3ff' stroke-width='4' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="assets/titan-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,9 +23,9 @@
 <div class="dust" aria-hidden="true"></div>
 
 <header class="bar">
-  <a class="logo" href="#" id="logoLink" aria-label="В начало">
-    <span class="logo-mark">Т</span>
-    <span class="logo-text">Титан<small>PR-отдел · Новый год</small></span>
+  <a class="logo" href="#" id="logoLink" aria-label="Титан — в начало">
+    <span class="logo-plate"><img src="assets/titan-logo.svg" alt="Титан — группа компаний"></span>
+    <span class="logo-text">PR-отдел<small>Новый год 2026/27</small></span>
   </a>
 
   <div class="bar-mid">
@@ -213,8 +213,20 @@
           <button type="button" class="chip" data-value="«Давайте ещё один созвон»">«Давайте ещё один созвон»</button>
           <button type="button" class="chip" data-value="Правки в последнюю минуту">Правки в последнюю минуту</button>
           <button type="button" class="chip" data-value="Коллеги, я в отпуске">Коллеги, я в отпуске</button>
+          <button type="button" class="chip" data-value="«Без комментариев»">«Без комментариев»</button>
+          <button type="button" class="chip" data-value="Комментарий вне протокола">Комментарий вне протокола</button>
+          <button type="button" class="chip" data-value="Согласовали и передумали">Согласовали и передумали</button>
+          <button type="button" class="chip" data-value="«Это не мы, это подрядчик»">«Это не мы, это подрядчик»</button>
+          <button type="button" class="chip" data-value="Пресс-кит на 40 страниц">Пресс-кит на 40 страниц</button>
+          <button type="button" class="chip" data-value="Черновик_финал_финал_3">Черновик_финал_финал_3</button>
+          <button type="button" class="chip" data-value="«Где релиз?»">«Где релиз?»</button>
           <button type="button" class="chip" data-value="Ничего, шутим не про работу">Не про работу</button>
         </div>
+
+        <label class="field mt-16">
+          <span class="label">Свой мем, без которого номер не состоится</span>
+          <input type="text" data-field="ownMeme" placeholder="Например: «Согласовано, но не с первого раза»">
+        </label>
 
         <p class="label mt-28">Что обязательно должно быть</p>
         <div class="chips" data-group="mustHave">
@@ -563,7 +575,7 @@
 </main>
 
 <footer class="foot">
-  <span>ГК «Титан» · PR-отдел · Новый год 2026/27</span>
+  <span class="foot-brand"><img class="foot-mark" src="assets/titan-mark.svg" alt=""> ГК «Титан» · PR-отдел · Новый год 2026/27</span>
   <span>Внутренняя анкета · ответы видят только организаторы</span>
 </footer>
 

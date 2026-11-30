@@ -20,7 +20,7 @@ const SHEET_NAME = "Ответы";
 
 const HEADERS = [
   "createdAt", "id", "name", "role", "contact", "experience", "willingness",
-  "genres", "duration", "mood", "risk", "idea", "prMemes", "mustHave", "taboo",
+  "genres", "duration", "mood", "risk", "idea", "prMemes", "ownMeme", "mustHave", "taboo",
   "finalPhrase", "stageRoles", "solo", "costumes", "image", "skills", "days",
   "time", "frequency", "absences", "eventDate", "deadline", "styles", "refs",
   "likes", "antiRefs", "music", "tech", "fears", "approver", "comment",

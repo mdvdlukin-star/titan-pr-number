@@ -23,7 +23,7 @@ const HEADERS = [
   "genres", "duration", "mood", "risk", "idea", "prMemes", "mustHave", "taboo",
   "finalPhrase", "stageRoles", "solo", "costumes", "image", "skills", "days",
   "time", "frequency", "absences", "eventDate", "deadline", "styles", "refs",
-  "likes", "antiRefs", "music", "budget", "tech", "approver", "comment",
+  "likes", "antiRefs", "music", "tech", "fears", "approver", "comment",
   "consent", "userAgent"
 ];
 

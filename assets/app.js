@@ -309,7 +309,7 @@ function validateAll() {
 
 const ARRAY_KEYS = [
   "genres", "prMemes", "mustHave", "taboo", "stageRoles",
-  "image", "days", "styles", "music", "tech",
+  "image", "days", "styles", "music", "tech", "fears",
 ];
 
 function buildPayload() {
@@ -347,8 +347,8 @@ function buildPayload() {
     likes: state.fields.likes || "",
     antiRefs: state.fields.antiRefs || "",
     music: "",
-    budget: (state.groups.budget || [])[0] || "",
     tech: "",
+    fears: "",
     approver: state.fields.approver || "",
     comment: state.fields.comment || "",
     consent: state.fields.consent ? "Да" : "Нет",
@@ -429,8 +429,8 @@ const DEMO = {
     time: ["После работы"],
     styles: ["Большая сцена", "Кино", "Стендап"],
     music: ["Поп-хиты", "Ретро"],
-    budget: ["100–300 тыс ₽"],
     tech: ["Экран", "Свет", "Звук"],
+    fears: ["Забыть текст", "Костюм"],
   },
   refs: [
     { link: "https://youtube.com/watch?v=example", note: "Темп и финальный поворот" },

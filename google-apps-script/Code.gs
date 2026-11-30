@@ -3,7 +3,7 @@
  *
  * КАК ПОДКЛЮЧИТЬ (5 минут):
  * 1. Создай пустую Google Таблицу.
- * 2. Расширения → Apps Script.
+ * 2. Расширения → Apps Script (или отдельный проект + SPREADSHEET_ID).
  * 3. Вставь этот код вместо содержимого Code.gs.
  * 4. Замени ADMIN_KEY на свой секретный ключ (придумай длинный, например titan-2027-xxxx).
  * 5. Развернуть → Новое развёртывание → тип «Веб-приложение».
@@ -18,6 +18,11 @@
 const ADMIN_KEY = "CHANGE_ME_LONG_RANDOM_KEY";
 const SHEET_NAME = "Ответы";
 
+// Если скрипт создан отдельно от таблицы, вставь ID таблицы из её URL:
+// https://docs.google.com/spreadsheets/d/<ВОТ_ЭТОТ_ID>/edit
+// Если оставить пустым, скрипт возьмёт таблицу, к которой привязан.
+const SPREADSHEET_ID = "";
+
 const HEADERS = [
   "createdAt", "id", "name", "role", "contact", "experience", "willingness",
   "genres", "duration", "mood", "risk", "idea", "prMemes", "ownMeme", "mustHave", "taboo",
@@ -28,7 +33,9 @@ const HEADERS = [
 ];
 
 function getSheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SPREADSHEET_ID
+    ? SpreadsheetApp.openById(SPREADSHEET_ID)
+    : SpreadsheetApp.getActiveSpreadsheet();
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) sheet = ss.insertSheet(SHEET_NAME);
   if (sheet.getLastRow() === 0) {

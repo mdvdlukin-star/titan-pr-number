@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Номер PR-отдела — анкета для девушек «Титан»</title>
+<meta name="description" content="Внутренняя анкета PR-отдела ГК «Титан»: новогодний номер, роли, идеи, репетиции и референсы. 7 шагов, 8–10 минут.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#05060a">
+<meta property="og:title" content="Новый год. Сцена. Мы.">
+<meta property="og:description" content="Анкета для девушек PR-отдела: соберём номер, который не стыдно показать коллегам.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2305060a'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23dfe9ff' stroke-opacity='.35'/%3E%3Cpath d='M20 24h24M32 24v20' stroke='%23eef3ff' stroke-width='4' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="stage-light" aria-hidden="true"></div>
+<div class="stage-floor" aria-hidden="true"></div>
+<div class="dust" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="logo" href="#" id="logoLink" aria-label="В начало">
+    <span class="logo-mark">Т</span>
+    <span class="logo-text">Титан<small>PR-отдел · Новый год</small></span>
+  </a>
+
+  <div class="bar-mid">
+    <div class="mini-steps" id="miniSteps" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <span class="step-counter" id="stepCounter">01 / 07</span>
+  </div>
+
+  <div class="bar-actions">
+    <span class="save-state" id="saveState">Черновик сохраняется</span>
+    <button class="btn btn-ghost btn-sm" type="button" id="demoBtn" title="Посмотреть заполненный пример">Демо</button>
+    <button class="btn btn-ghost btn-sm" type="button" id="resetBtn">Сбросить</button>
+  </div>
+</header>
+
+<main class="stage">
+
+  <form id="briefForm" novalidate autocomplete="off">
+
+    <!-- ============ 01 ============ -->
+    <section class="step is-active" data-step="0" aria-labelledby="s1-title">
+      <p class="kicker"><span>01</span> Кто ты</p>
+      <h1 id="s1-title">Новый год. Сцена.<br><em>Мы.</em></h1>
+      <p class="lead">Это не экзамен и не аттестация. Нужно понять, кто готов выйти на сцену, что мы хотим сказать и где заканчивается юмор. Отвечай честно: «нет» — тоже нормальный ответ.</p>
+
+      <div class="meta-row">
+        <span>PR-отдел</span>
+        <span>5–8 участниц</span>
+        <span>декабрь 2026</span>
+        <span>8–10 минут</span>
+      </div>
+
+      <div class="panel">
+        <div class="grid grid-2">
+          <label class="field">
+            <span class="label">Как тебя зовут <b>*</b></span>
+            <input type="text" data-field="name" data-required placeholder="Имя и фамилия">
+            <small class="error">Напиши имя</small>
+          </label>
+
+          <label class="field">
+            <span class="label">Роль в PR-отделе <b>*</b></span>
+            <select data-field="role" data-required>
+              <option value="">Выбери</option>
+              <option>PR-директор</option>
+              <option>Руководитель направления</option>
+              <option>PR-специалист</option>
+              <option>SMM / контент</option>
+              <option>Дизайнер</option>
+              <option>Ассистент</option>
+              <option>Другое</option>
+            </select>
+            <small class="error">Выбери роль</small>
+          </label>
+
+          <label class="field">
+            <span class="label">Telegram или телефон <b>*</b></span>
+            <input type="text" data-field="contact" data-required placeholder="@nickname">
+            <small class="error">Оставь контакт</small>
+          </label>
+
+          <label class="field">
+            <span class="label">Опыт выступлений</span>
+            <select data-field="experience">
+              <option value="">Пока не знаю</option>
+              <option>Никогда не выступала</option>
+              <option>Школьная самодеятельность</option>
+              <option>Корпоративы и вечеринки</option>
+              <option>Сцена / профессионально</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <p class="label label-block">Готова выйти на сцену? <b>*</b></p>
+      <div class="choice-grid select-group" data-group="willingness" data-single="true" data-required-group="willingness">
+        <button type="button" class="choice" data-value="Выхожу на сцену">
+          <span class="choice-title">Выхожу</span>
+          <span class="choice-desc">Хочу быть в номере, готова репетировать.</span>
+          <span class="choice-check"></span>
+        </button>
+        <button type="button" class="choice" data-value="Готова, но страшно">
+          <span class="choice-title">Готова, но страшно</span>
+          <span class="choice-desc">Выйду, если поможете и не бросите.</span>
+          <span class="choice-check"></span>
+        </button>
+        <button type="button" class="choice" data-value="Помогу за кулисами">
+          <span class="choice-title">За кулисами</span>
+          <span class="choice-desc">Костюмы, реквизит, техника, поддержка.</span>
+          <span class="choice-check"></span>
+        </button>
+        <button type="button" class="choice" data-value="Пока не решила">
+          <span class="choice-title">Пока не решила</span>
+          <span class="choice-desc">Хочу сначала услышать идею.</span>
+          <span class="choice-check"></span>
+        </button>
+      </div>
+      <small class="error group-error" data-error-for="willingness">Выбери вариант</small>
+
+      <div class="nav-row">
+        <span class="nav-hint">Есть вопросы — пиши автору ссылки</span>
+        <button class="btn btn-primary" type="button" data-next>Дальше <span class="arrow">→</span></button>
+      </div>
+    </section>
+
+    <!-- ============ 02 ============ -->
+    <section class="step" data-step="1" aria-labelledby="s2-title">
+      <p class="kicker"><span>02</span> Формат</p>
+      <h2 id="s2-title">Что именно <em>мы делаем</em>?</h2>
+      <p class="lead">Можно выбрать несколько вариантов. Голоса соберём и покажем команде — финальный формат утвердим вместе.</p>
+
+      <div class="panel">
+        <p class="label">Жанр <b>*</b></p>
+        <div class="chips" data-group="genres" data-max="3" data-required-group="genres">
+          <button type="button" class="chip" data-value="Танец">Танец</button>
+          <button type="button" class="chip" data-value="Вокал">Вокал</button>
+          <button type="button" class="chip" data-value="Театральный скетч">Театральный скетч</button>
+          <button type="button" class="chip" data-value="Видео + живой финал">Видео + живой финал</button>
+          <button type="button" class="chip" data-value="Мюзикл-попурри">Мюзикл-попурри</button>
+          <button type="button" class="chip" data-value="Пусть предложат">Пусть предложат</button>
+        </div>
+        <small class="error group-error" data-error-for="genres">Выбери хотя бы один жанр</small>
+
+        <p class="label mt-28">Длительность</p>
+        <div class="chips" data-group="duration" data-single="true">
+          <button type="button" class="chip" data-value="3–5 минут">3–5 минут</button>
+          <button type="button" class="chip" data-value="5–7 минут">5–7 минут</button>
+          <button type="button" class="chip" data-value="7–10 минут">7–10 минут</button>
+          <button type="button" class="chip" data-value="10+ минут">10+ минут</button>
+        </div>
+
+        <p class="label mt-28">Настроение</p>
+        <div class="chips" data-group="mood" data-single="true">
+          <button type="button" class="chip" data-value="Самоирония">Самоирония</button>
+          <button type="button" class="chip" data-value="Хулиганство">Хулиганство</button>
+          <button type="button" class="chip" data-value="Тепло и по-домашнему">Тепло</button>
+          <button type="button" class="chip" data-value="Пафос с иронией">Пафос с иронией</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="slider-head">
+          <p class="label">Насколько можно уйти в безумие?</p>
+          <output id="riskOut">50</output>
+        </div>
+        <input type="range" id="risk" min="0" max="100" value="50" data-field="risk" data-slider>
+        <div class="slider-legend"><span>Безопасно и прилично</span><span>Полный кринж, но смешно</span></div>
+        <p class="hint mt-12">Нет правильного ответа. Нам важно понять границу, за которую не стоит заходить.</p>
+      </div>
+
+      <div class="nav-row">
+        <button class="btn btn-ghost" type="button" data-prev><span class="arrow">←</span> Назад</button>
+        <button class="btn btn-primary" type="button" data-next>Дальше <span class="arrow">→</span></button>
+      </div>
+    </section>
+
+    <!-- ============ 03 ============ -->
+    <section class="step" data-step="2" aria-labelledby="s3-title">
+      <p class="kicker"><span>03</span> Идея</p>
+      <h2 id="s3-title">Про что <em>шутим</em>?</h2>
+      <p class="lead">PR-отдел — это люди, которые согласовывают согласования. У нас точно есть общие боли, которые зал узнает.</p>
+
+      <div class="panel">
+        <label class="field">
+          <span class="label">О чём номер? Одна мысль</span>
+          <textarea data-field="idea" rows="4" placeholder="Например: «Мы полгода согласовывали этот выход, поэтому выйдем на сцену хотя бы здесь»"></textarea>
+          <small class="hint">Можно сыро, можно одной фразой. Мы соберём идеи и покажем команде.</small>
+        </label>
+
+        <p class="label mt-28">Рабочие мемы PR — что узнает зал?</p>
+        <div class="chips" data-group="prMemes">
+          <button type="button" class="chip" data-value="Бесконечные согласования">Бесконечные согласования</button>
+          <button type="button" class="chip" data-value="Дедлайн был вчера">Дедлайн был вчера</button>
+          <button type="button" class="chip" data-value="«Мы всё согласовали»">«Мы всё согласовали»</button>
+          <button type="button" class="chip" data-value="Правки от всех">Правки от всех</button>
+          <button type="button" class="chip" data-value="Пресс-релиз в пятницу">Пресс-релиз в пятницу</button>
+          <button type="button" class="chip" data-value="Чаты на 200 сообщений">Чаты на 200 сообщений</button>
+          <button type="button" class="chip" data-value="«А можно ещё одну версию»">«Ещё одну версию»</button>
+          <button type="button" class="chip" data-value="Ничего, шутим не про работу">Не про работу</button>
+        </div>
+
+        <p class="label mt-28">Что обязательно должно быть</p>
+        <div class="chips" data-group="mustHave">
+          <button type="button" class="chip" data-value="Руководство">Руководство</button>
+          <button type="button" class="chip" data-value="Рабочие мемы PR">Мемы PR</button>
+          <button type="button" class="chip" data-value="Бренд «Титан»">Бренд «Титан»</button>
+          <button type="button" class="chip" data-value="Другие отделы">Другие отделы</button>
+          <button type="button" class="chip" data-value="Ничего обязательного">Ничего обязательного</button>
+        </div>
+
+        <p class="label mt-28">На что лучше не шутить</p>
+        <div class="chips" data-group="taboo">
+          <button type="button" class="chip" data-value="Политика">Политика</button>
+          <button type="button" class="chip" data-value="Религия">Религия</button>
+          <button type="button" class="chip" data-value="Личные темы">Личные темы</button>
+          <button type="button" class="chip" data-value="Вес и возраст">Вес и возраст</button>
+          <button type="button" class="chip" data-value="Руководство">Руководство</button>
+          <button type="button" class="chip" data-value="Конкуренты">Конкуренты</button>
+          <button type="button" class="chip" data-value="Ничего не запрещено">Ничего не запрещено</button>
+        </div>
+
+        <label class="field mt-28">
+          <span class="label">Фраза, которой должен закончиться номер</span>
+          <input type="text" data-field="finalPhrase" placeholder="Например: «Согласовано. Выходим»">
+        </label>
+      </div>
+
+      <div class="tip">
+        <span class="tip-mark">!</span>
+        <p><strong>Правило хорошего корпоративного номера:</strong> смеёмся над ситуацией, а не над человеком. Над «мы согласовывали это полгода» — да. Над конкретным коллегой — нет.</p>
+      </div>
+
+      <div class="nav-row">
+        <button class="btn btn-ghost" type="button" data-prev><span class="arrow">←</span> Назад</button>
+        <button class="btn btn-primary" type="button" data-next>Дальше <span class="arrow">→</span></button>
+      </div>
+    </section>
+
+    <!-- ============ 04 ============ -->
+    <section class="step" data-step="3" aria-labelledby="s4-title">
+      <p class="kicker"><span>04</span> Роль</p>
+      <h2 id="s4-title">Что ты готова <em>делать</em>?</h2>
+      <p class="lead">Не обязательно выбирать «танцевать». За кулисами тоже адски важно: реквизит, музыка, свет, костюмы.</p>
+
+      <div class="panel">
+        <p class="label">На сцене или рядом</p>
+        <div class="chips" data-group="stageRoles">
+          <button type="button" class="chip" data-value="Танцевать">Танцевать</button>
+          <button type="button" class="chip" data-value="Петь">Петь</button>
+          <button type="button" class="chip" data-value="Играть сценку">Играть сценку</button>
+          <button type="button" class="chip" data-value="Вести номер">Вести номер</button>
+          <button type="button" class="chip" data-value="За кадром: реквизит и техника">Реквизит и техника</button>
+          <button type="button" class="chip" data-value="Костюмы и грим">Костюмы и грим</button>
+          <button type="button" class="chip" data-value="Пока не знаю">Пока не знаю</button>
+        </div>
+
+        <div class="grid grid-2 mt-28">
+          <label class="field">
+            <span class="label">Соло или группа</span>
+            <select data-field="solo">
+              <option value="">Не важно</option>
+              <option>Хочу соло</option>
+              <option>Только в группе</option>
+              <option>Как решите</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="label">Костюмы</span>
+            <select data-field="costumes">
+              <option value="">На ваше усмотрение</option>
+              <option>Свои вещи</option>
+              <option>Сшить / заказать</option>
+              <option>Минимализм: джинсы и футболки</option>
+              <option>Хочу яркий образ</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="label mt-28">Отношение к образу</p>
+        <div class="chips" data-group="image">
+          <button type="button" class="chip" data-value="Готова к переодеваниям">Готова к переодеваниям</button>
+          <button type="button" class="chip" data-value="Яркий макияж — ок">Яркий макияж — ок</button>
+          <button type="button" class="chip" data-value="Спокойный образ">Спокойный образ</button>
+          <button type="button" class="chip" data-value="Без каблуков">Без каблуков</button>
+          <button type="button" class="chip" data-value="Без откровенных костюмов">Без откровенных костюмов</button>
+        </div>
+
+        <label class="field mt-28">
+          <span class="label">Что уже умеешь</span>
+          <textarea data-field="skills" rows="3" placeholder="Танцы, вокал, игра на инструменте, монтаж, грим, сценарии — всё, что может пригодиться"></textarea>
+        </label>
+      </div>
+
+      <div class="nav-row">
+        <button class="btn btn-ghost" type="button" data-prev><span class="arrow">←</span> Назад</button>
+        <button class="btn btn-primary" type="button" data-next>Дальше <span class="arrow">→</span></button>
+      </div>
+    </section>
+
+    <!-- ============ 05 ============ -->
+    <section class="step" data-step="4" aria-labelledby="s5-title">
+      <p class="kicker"><span>05</span> Репетиции</p>
+      <h2 id="s5-title">Когда мы <em>встречаемся</em>?</h2>
+      <p class="lead">Честно отметь дни, когда реально сможешь. Лучше меньше, но правда, чем «всегда» и потом «ой, не получилось».</p>
+
+      <div class="panel">
+        <p class="label">Удобные дни</p>
+        <div class="chips" data-group="days">
+          <button type="button" class="chip" data-value="Пн">Пн</button>
+          <button type="button" class="chip" data-value="Вт">Вт</button>
+          <button type="button" class="chip" data-value="Ср">Ср</button>
+          <button type="button" class="chip" data-value="Чт">Чт</button>
+          <button type="button" class="chip" data-value="Пт">Пт</button>
+          <button type="button" class="chip" data-value="Сб">Сб</button>
+          <button type="button" class="chip" data-value="Вс">Вс</button>
+        </div>
+
+        <p class="label mt-28">Удобное время</p>
+        <div class="chips" data-group="time" data-single="true">
+          <button type="button" class="chip" data-value="До работы">До работы</button>
+          <button type="button" class="chip" data-value="Обед">Обед</button>
+          <button type="button" class="chip" data-value="После работы">После работы</button>
+          <button type="button" class="chip" data-value="Выходные">Выходные</button>
+        </div>
+
+        <div class="grid grid-2 mt-28">
+          <label class="field">
+            <span class="label">Сколько репетиций в неделю</span>
+            <select data-field="frequency">
+              <option value="">Обсудим</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3+</option>
+              <option>Только онлайн / видео</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="label">Дата корпоратива</span>
+            <input type="date" data-field="eventDate">
+          </label>
+        </div>
+
+        <label class="field mt-20">
+          <span class="label">Командировки, отпуска, ограничения</span>
+          <textarea data-field="absences" rows="3" placeholder="Например: «с 8 по 15 декабря в командировке»"></textarea>
+        </label>
+      </div>
+
+      <div class="nav-row">
+        <button class="btn btn-ghost" type="button" data-prev><span class="arrow">←</span> Назад</button>
+        <button class="btn btn-primary" type="button" data-next>Дальше <span class="arrow">→</span></button>
+      </div>
+    </section>
+
+    <!-- ============ 06 ============ -->
+    <section class="step" data-step="5" aria-labelledby="s6-title">
+      <p class="kicker"><span>06</span> Стиль</p>
+      <h2 id="s6-title">На что это должно быть <em>похоже</em>?</h2>
+      <p class="lead">Выбери до трёх направлений. Не про бюджет — про вкус. Если сложно, пропусти: предложим сами.</p>
+
+      <div class="mood-grid select-group" data-group="styles" data-max="3">
+        <button type="button" class="mood mood-1" data-value="Большая сцена">
+          <span class="mood-num">01</span>
+          <span class="mood-word">Сцена</span>
+          <span class="mood-tags">свет · дым · масштаб</span>
+          <span class="mood-check"></span>
+        </button>
+        <button type="button" class="mood mood-2" data-value="Кино">
+          <span class="mood-num">02</span>
+          <span class="mood-word">Кино</span>
+          <span class="mood-tags">крупные планы · саундтрек</span>
+          <span class="mood-check"></span>
+        </button>
+        <button type="button" class="mood mood-3" data-value="Театр">
+          <span class="mood-num">03</span>
+          <span class="mood-word">Театр</span>
+          <span class="mood-tags">занавес · костюмы · драма</span>
+          <span class="mood-check"></span>
+        </button>
+        <button type="button" class="mood mood-4" data-value="ТикТок">
+          <span class="mood-num">04</span>
+          <span class="mood-word">ТикТок</span>
+          <span class="mood-tags">вертикалка · скорость · тренды</span>
+          <span class="mood-check"></span>
+        </button>
+        <button type="button" class="mood mood-5" data-value="Ретро">
+          <span class="mood-num">05</span>
+          <span class="mood-word">Ретро</span>
+          <span class="mood-tags">VHS · 90-е · ностальгия</span>
+          <span class="mood-check"></span>
+        </button>
+        <button type="button" class="mood mood-6" data-value="Мюзикл">
+          <span class="mood-num">06</span>
+          <span class="mood-word">Мюзикл</span>
+          <span class="mood-tags">хор · блёстки · финал</span>
+          <span class="mood-check"></span>
+        </button>
+        <button type="button" class="mood mood-7" data-value="Стендап">
+          <span class="mood-num">07</span>
+          <span class="mood-word">Стендап</span>
+          <span class="mood-tags">микрофон · зал · импровизация</span>
+          <span class="mood-check"></span>
+        </button>
+        <button type="button" class="mood mood-8" data-value="Артхаус">
+          <span class="mood-num">08</span>
+          <span class="mood-word">Артхаус</span>
+          <span class="mood-tags">ч/б · странно · красиво</span>
+          <span class="mood-check"></span>
+        </button>
+      </div>
+      <p class="selection-note"><span id="styleCount">0</span> из 3 выбрано</p>
+
+      <div class="panel">
+        <div class="card-head">
+          <span class="tag">Референсы</span>
+          <h3>Что нравится</h3>
+        </div>
+
+        <div id="refList" class="ref-list">
+          <div class="ref-row">
+            <label class="field">
+              <span class="label">Ссылка</span>
+              <input type="url" class="ref-link" placeholder="https://youtube.com/…">
+            </label>
+            <label class="field">
+              <span class="label">Что именно</span>
+              <input type="text" class="ref-note" placeholder="Темп, свет, поворот">
+            </label>
+            <button type="button" class="ref-remove" aria-label="Удалить">×</button>
+          </div>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm mt-8" id="addRef">+ Добавить</button>
+
+        <label class="field mt-24">
+          <span class="label">Что общего в примерах</span>
+          <textarea data-field="likes" rows="3" placeholder="Например: «мало пафоса, живые эмоции, быстрый темп»"></textarea>
+        </label>
+
+        <label class="field mt-16">
+          <span class="label">Так точно не надо</span>
+          <textarea data-field="antiRefs" rows="3" placeholder="Например: «блестящие костюмы и шутки про начальника»"></textarea>
+        </label>
+
+        <p class="label mt-28">Музыка</p>
+        <div class="chips" data-group="music">
+          <button type="button" class="chip" data-value="Поп-хиты">Поп-хиты</button>
+          <button type="button" class="chip" data-value="Рок">Рок</button>
+          <button type="button" class="chip" data-value="Электроника">Электроника</button>
+          <button type="button" class="chip" data-value="Оркестр">Оркестр</button>
+          <button type="button" class="chip" data-value="Ретро">Ретро</button>
+          <button type="button" class="chip" data-value="Своя переделанная песня">Своя переделка</button>
+        </div>
+      </div>
+
+      <div class="nav-row">
+        <button class="btn btn-ghost" type="button" data-prev><span class="arrow">←</span> Назад</button>
+        <button class="btn btn-primary" type="button" data-next>Дальше <span class="arrow">→</span></button>
+      </div>
+    </section>
+
+    <!-- ============ 07 ============ -->
+    <section class="step" data-step="6" aria-labelledby="s7-title">
+      <p class="kicker"><span>07</span> Финал</p>
+      <h2 id="s7-title">Последние <em>детали</em>.</h2>
+      <p class="lead">Это не бюджетный комитет. Просто чтобы не придумать номер за миллион, когда в кармане три тысячи и энтузиазм.</p>
+
+      <div class="panel">
+        <p class="label">Ориентир по бюджету на номер</p>
+        <div class="chips" data-group="budget" data-single="true">
+          <button type="button" class="chip" data-value="До 100 тыс ₽">До 100 тыс ₽</button>
+          <button type="button" class="chip" data-value="100–300 тыс ₽">100–300 тыс ₽</button>
+          <button type="button" class="chip" data-value="300–600 тыс ₽">300–600 тыс ₽</button>
+          <button type="button" class="chip" data-value="600 тыс ₽+">600 тыс ₽+</button>
+          <button type="button" class="chip" data-value="Обсудим на созвоне">Обсудим</button>
+        </div>
+
+        <p class="label mt-28">Что есть на площадке</p>
+        <div class="chips" data-group="tech">
+          <button type="button" class="chip" data-value="Экран">Экран</button>
+          <button type="button" class="chip" data-value="Свет">Свет</button>
+          <button type="button" class="chip" data-value="Звук">Звук</button>
+          <button type="button" class="chip" data-value="Петлички">Петлички</button>
+          <button type="button" class="chip" data-value="Дым / спецэффекты">Дым</button>
+          <button type="button" class="chip" data-value="Уточним с площадкой">Уточним</button>
+        </div>
+
+        <div class="grid grid-2 mt-28">
+          <label class="field">
+            <span class="label">Кто утверждает финал</span>
+            <input type="text" data-field="approver" placeholder="Имя, роль">
+          </label>
+          <label class="field">
+            <span class="label">Когда нужна готовность</span>
+            <input type="date" data-field="deadline">
+          </label>
+        </div>
+
+        <label class="field mt-20">
+          <span class="label">Всё, что мы не спросили</span>
+          <textarea data-field="comment" rows="3" placeholder="Любимая песня, страх сцены, идея, которую стеснялась предложить — пиши сюда"></textarea>
+        </label>
+
+        <label class="consent">
+          <input type="checkbox" id="consent" data-required>
+          <span>Согласна, что ответы увидит команда подготовки номера. Наружу ничего не уйдёт.</span>
+        </label>
+        <small class="error consent-error">Нужно согласие, чтобы отправить ответ</small>
+      </div>
+
+      <div class="tip">
+        <span class="tip-mark">✓</span>
+        <p><strong>Что дальше.</strong> Ответ уйдёт в общую таблицу. Когда соберём все голоса — покажем сводку и соберём первый созвон по номеру.</p>
+      </div>
+
+      <div class="nav-row">
+        <button class="btn btn-ghost" type="button" data-prev><span class="arrow">←</span> Назад</button>
+        <button class="btn btn-primary btn-lg" type="button" id="submitBtn">Отправить ответ <span class="arrow">→</span></button>
+      </div>
+    </section>
+
+  </form>
+
+  <!-- ============ DONE ============ -->
+  <section class="done" id="done" hidden aria-labelledby="done-title">
+    <div class="done-light" aria-hidden="true"></div>
+    <p class="kicker"><span>Готово</span> Ответ отправлен</p>
+    <h2 id="done-title">Голос <em>учтён</em>.</h2>
+    <p class="lead" id="doneText">Спасибо. Ответ ушёл команде подготовки. Если вспомнишь что-то ещё — напиши автору ссылки.</p>
+    <div class="done-actions">
+      <button class="btn btn-primary" type="button" id="againBtn">Заполнить ещё раз</button>
+      <a class="btn btn-ghost" href="./">На главную</a>
+    </div>
+    <p class="done-note" id="doneNote"></p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>ГК «Титан» · PR-отдел · Новый год 2026/27</span>
+  <span>Внутренняя анкета · ответы видят только организаторы</span>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ответы — номер PR-отдела «Титан»</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#05060a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2305060a'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23dfe9ff' stroke-opacity='.35'/%3E%3Cpath d='M20 24h24M32 24v20' stroke='%23eef3ff' stroke-width='4' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/admin.css">
+</head>
+<body class="admin-body">
+
+<div class="stage-light" aria-hidden="true"></div>
+<div class="stage-floor" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="logo" href="./">
+    <span class="logo-mark">Т</span>
+    <span class="logo-text">Титан<small>PR-отдел · ответы</small></span>
+  </a>
+
+  <div class="bar-actions" id="topActions" hidden>
+    <a class="btn btn-ghost btn-sm" href="./">К анкете</a>
+    <button class="btn btn-ghost btn-sm" type="button" id="refreshBtn">Обновить</button>
+    <button class="btn btn-ghost btn-sm" type="button" id="logoutBtn">Выйти</button>
+  </div>
+</header>
+
+<main class="admin-main">
+
+  <section class="login" id="login">
+    <p class="kicker"><span>PR</span> Результаты</p>
+    <h1>Ответы <em>команды</em>.</h1>
+    <p class="lead">Страница только для организатора. Введи ключ, который задан в Google Apps Script. Ключ хранится в этой вкладке и никуда не сохраняется.</p>
+
+    <form class="login-form" id="loginForm" autocomplete="off">
+      <label class="field">
+        <span class="label">Ключ доступа</span>
+        <input type="password" id="keyInput" placeholder="titan-2027-…" autocomplete="current-password">
+      </label>
+      <button class="btn btn-primary" type="submit">Открыть ответы</button>
+    </form>
+
+    <p class="login-error" id="loginError"></p>
+
+    <div class="demo-hint" id="demoHint">
+      <p><strong>Демо-режим.</strong> Хранилище ещё не подключено. Можно посмотреть страницу на примерах.</p>
+      <button class="btn btn-ghost btn-sm" type="button" id="demoLogin">Смотреть демо</button>
+    </div>
+  </section>
+
+  <section class="dash" id="dashboard" hidden>
+    <div class="dash-head">
+      <div>
+        <p class="kicker"><span>PR</span> Сводка</p>
+        <h1>Что говорят <em>девушки</em>.</h1>
+        <p class="lead" id="dashLead"></p>
+      </div>
+      <div class="total-card">
+        <span class="total-num" id="totalNum">0</span>
+        <span class="total-label">ответов</span>
+      </div>
+    </div>
+
+    <div class="notice" id="demoNotice" hidden>
+      Демо-режим: показаны примеры и ответы, сохранённые в этом браузере. Подключите Google Apps Script, чтобы собирать настоящие ответы.
+    </div>
+
+    <div class="stats-grid" id="statsGrid"></div>
+
+    <div class="bars-grid">
+      <div class="panel">
+        <div class="card-head"><span class="tag">Голоса</span><h3>Жанр</h3></div>
+        <div class="bars" id="genreBars"></div>
+      </div>
+      <div class="panel">
+        <div class="card-head"><span class="tag">Голоса</span><h3>Стиль</h3></div>
+        <div class="bars" id="styleBars"></div>
+      </div>
+      <div class="panel">
+        <div class="card-head"><span class="tag">Готовность</span><h3>Выход на сцену</h3></div>
+        <div class="bars" id="willingBars"></div>
+      </div>
+      <div class="panel">
+        <div class="card-head"><span class="tag">График</span><h3>Удобные дни</h3></div>
+        <div class="bars" id="dayBars"></div>
+      </div>
+    </div>
+
+    <div class="panel responses-panel">
+      <div class="card-head">
+        <span class="tag">Все ответы</span>
+        <h3>Респонденты</h3>
+        <div class="panel-actions">
+          <button class="btn btn-ghost btn-sm" type="button" id="csvBtn">CSV</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="jsonBtn">JSON</button>
+        </div>
+      </div>
+      <div class="responses" id="responses"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>ГК «Титан» · PR-отдел · внутренняя страница</span>
+  <span id="modeLabel">—</span>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/config.js"></script>
+<script src="assets/admin.js"></script>
+</body>
+</html>

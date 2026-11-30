@@ -284,12 +284,12 @@ h1, h2 {
 
 h1 em, h2 em, .done h2 em {
   font-style: normal;
-  background: linear-gradient(180deg, #ffffff 0%, #ffffff 38%, #d9e2f2 52%, #ffffff 66%, #e9effb 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #dfe9ff;
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
   padding-right: .03em;
-  filter: drop-shadow(0 0 26px rgba(200, 220, 255, .35));
+  filter: drop-shadow(0 0 30px rgba(180, 205, 255, .45));
 }
 
 h3 {

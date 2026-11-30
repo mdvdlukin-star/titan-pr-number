@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 110" role="img" aria-label="Титан — группа компаний">
+  <g fill="none" stroke="#8CC63F" stroke-width="8" stroke-linecap="round">
+    <path d="M8 58A50 50 0 0 1 58 8"/>
+    <path d="M8 38A30 30 0 0 1 38 8"/>
+    <path d="M8 18A10 10 0 0 1 18 8"/>
+  </g>
+
+  <text x="31" y="84"
+        font-family="Arial Black, Arial, Helvetica, sans-serif"
+        font-size="60" font-weight="900" letter-spacing="3"
+        textLength="300" lengthAdjust="spacingAndGlyphs"
+        fill="#1D4E9E">ТИТАН</text>
+
+  <text x="181" y="104" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="13" letter-spacing=".6"
+        fill="#1D4E9E">группа компаний</text>
+</svg>

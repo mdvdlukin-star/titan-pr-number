@@ -332,6 +332,9 @@
   .dash-head { flex-direction: column; align-items: flex-start; }
   .total-card { align-items: flex-start; }
   .login-form { grid-template-columns: 1fr; }
+  .admin-form-link { display: none; }
+  .responses-panel .card-head { flex-wrap: wrap; }
+  .responses-panel .panel-actions { width: 100%; margin-left: 0; }
   .resp summary { flex-wrap: wrap; gap: 6px 10px; }
   .resp-time { width: 100%; margin-left: 0; }
   .resp dl { grid-template-columns: 1fr; gap: 2px; }
